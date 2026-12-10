@@ -91,10 +91,10 @@ streamlit run app.py
 ## Application Screenshots
 
 ### E-Waste Detection Interface
-![E-Waste Detection](images/ewaste_detection.png)
+![E-Waste Detection](images/ewaste.webp)
 
 ### E-Waste Detection Results
-![Detection Results](images/ewaste.webp)
+![Detection Results](images/ewaste_detection.png)
 
 ## Application Modules
 
